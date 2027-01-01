@@ -6,7 +6,7 @@ function __fish_timew_get_commands
     timew help | sed -n \
       -e '/^Usage:/d' \
       -e '/^Additional help:/q' \
-      -e 's/timew \[*\([a-z]\+\)\]*.*/\1/p' | string trim
+      -e 's/timew \[*\([a-z]\{1,\}\)\]*.*/\1/p' | string trim
 end
 
 function __fish_timew_get_tags
@@ -17,7 +17,7 @@ function __fish_timew_get_tags
 end
 
 function __fish_timew_get_ids
-    timew summary :ids | sed -n -e 's/.*@\([0-9]\+\).*/@\1/p'
+    timew summary :ids | sed -n -e 's/.*@\([0-9]\{1,\}\).*/@\1/p'
 end
 
 function __fish_timew_get_reports
