@@ -4,7 +4,7 @@
 
 function __fish_timew_get_commands
     timew help | sed -e '/^Usage:/d'  -e '/^Additional help:/Q' \
-        -e 's/timew \[*\([a-z]\+\)\]*.*/\1/g;tx;d;:x' | string trim
+        -e 's/timew \[*\([a-z]\+\)\]*.*/\1/;tx;d;:x' | string trim
 end
 
 function __fish_timew_get_tags
