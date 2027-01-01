@@ -31,7 +31,7 @@ end
 #        <duration> before/after <date>
 #        <duration> ago
 #        [for] <duration>
-# timew show | sed -n '/\s\s.*:/p'
+# timew show | sed -n '/[[:space:]][[:space:]].*:/p'
 
 set -l commands "(__fish_timew_get_commands)"
 set -l reports "(__fish_timew_get_reports)"
