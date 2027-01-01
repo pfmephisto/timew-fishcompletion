@@ -3,8 +3,10 @@
 # put this file in ~/.config/fish/completions/
 
 function __fish_timew_get_commands
-    timew help | sed -n -e '/^Usage:/d'  -e '/^Additional help:/q' \
-        -e 's/timew \[*\([a-z]\+\)\]*.*/\1/p' | string trim
+    timew help | sed -n \
+      -e '/^Usage:/d' \
+      -e '/^Additional help:/q' \
+      -e 's/timew \[*\([a-z]\+\)\]*.*/\1/p' | string trim
 end
 
 function __fish_timew_get_tags
